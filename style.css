@@ -1,0 +1,119 @@
+:root {
+    color-scheme: light;
+    --ink: #202a38;
+    --muted: #77808d;
+    --blue: #2459a6;
+    --blue-dark: #1d4786;
+    --surface: #ffffff;
+    --canvas: #f4f4f4;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+}
+
+.page-heading h1 {
+    color: var(--ink);
+    letter-spacing: -0.04em;
+}
+
+.eyebrow,
+.product-category {
+    color: var(--blue);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.subtitle,
+.product-description,
+.footer-note {
+    color: var(--muted);
+}
+
+.catalog {
+    max-width: 1120px;
+    margin: 0 auto;
+    background-color: #e9edf3;
+}
+
+.product-card {
+    background-color: var(--surface);
+    box-shadow: 0 8px 24px rgb(32 42 56 / 7%);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgb(32 42 56 / 12%);
+}
+
+.product-visual {
+    position: relative;
+    display: grid;
+    min-height: 220px;
+    overflow: hidden;
+    place-items: center;
+    background-color: #f1f3f6;
+}
+
+.product-image {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 250ms ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.04);
+}
+
+.product-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 0.35rem 0.6rem;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 92%);
+    color: var(--blue);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.product-price {
+    color: var(--ink);
+    font-size: 1.35rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.product-price span {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.btn-primary {
+    border-color: var(--blue);
+    background-color: var(--blue);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    border-color: var(--blue-dark);
+    background-color: var(--blue-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
